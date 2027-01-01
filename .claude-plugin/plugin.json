@@ -1,0 +1,8 @@
+{
+  "name": "smarter-ai",
+  "description": "Skills that make working with Claude better. grill-with-facts looks up the facts first, then asks one question at a time, and ends with all decisions and all assumptions.",
+  "author": { "name": "Bonzay0" },
+  "repository": "https://github.com/Bonzay0/smarter-ai",
+  "license": "MIT",
+  "keywords": ["planning", "grilling", "fact-check", "decisions"]
+}

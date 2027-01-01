@@ -1,0 +1,12 @@
+{
+  "name": "smarter-ai",
+  "description": "Skills that make working with Claude better.",
+  "owner": { "name": "Bonzay0" },
+  "plugins": [
+    {
+      "name": "smarter-ai",
+      "source": "./",
+      "description": "Skills that make working with Claude better. First one: grill-with-facts, grilling with the facts looked up first."
+    }
+  ]
+}
