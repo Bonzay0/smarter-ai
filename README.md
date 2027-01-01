@@ -24,7 +24,7 @@ Start it with:
 
 ## Install
 
-**In your Claude account**, for cloud sessions and every PC signed in to that account: open [Customize > Plugins](https://claude.ai/customize/plugins), choose **Add > Add marketplace**, enter `mattpocock/skills` and add its plugin. Do the same with `Bonzay0/smarter-ai`.
+**In your Claude account**, for cloud sessions and every PC signed in to that account: open [Customize > Plugins](https://claude.ai/customize/plugins), choose **Add > Add marketplace**, enter `mattpocock/skills` and add its plugin. Do the same with `Bonzay0/smarter-ai`. Switch on **Sync automatically** for both, and updates arrive by themselves.
 
 **Only in Claude Code on one PC:**
 
